@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Vida Plena</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        section {
+            padding: 40px;
+        }
+        h1, h2 {
+            color: #0077b6;
+        }
+        .services, .team {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+        }
+        form input, form select, form button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            background: #0077b6;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        footer {
+            text-align: center;
+            background: #0077b6;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Clínica Vida Plena</h1>
+        <nav>
+            <a href="#servicos">Serviços</a>
+            <a href="#equipe">Equipe</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Seção Serviços -->
+    <section id="servicos">
+        <h2>Nossos Serviços</h2>
+        <div class="services">
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150.png?text=Atendimento+Médico" alt="Atendimento médico">
+                <h3>Atendimento Médico</h3>
+                <p>Consultas médicas de diversas especialidades para cuidar da sua saúde.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150.png?text=Exames+Laboratoriais" alt="Exames">
+                <h3>Exames Laboratoriais</h3>
+                <p>Serviços de exames de imagem e análises clínicas com tecnologia avançada.</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/250x150.png?text=Nutrição" alt="Nutrição">
+                <h3>Aconselhamento Nutricional</h3>
+                <p>Orientações personalizadas para uma vida mais saudável e equilibrada.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Equipe -->
+    <section id="equipe">
+        <h2>Nossa Equipe</h2>
+        <div class="team">
+            <div class="card">
+                <img src="https://via.placeholder.com/200.png?text=Dr.+João" alt="Médico João">
+                <h3>Dr. João Silva</h3>
+                <p>Médico Clínico</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200.png?text=Dra.+Maria" alt="Nutricionista Maria">
+                <h3>Dra. Maria Souza</h3>
+                <p>Nutricionista</p>
+            </div>
+            <div class="card">
+                <img src="https://via.placeholder.com/200.png?text=Enf.+Carlos" alt="Enfermeiro Carlos">
+                <h3>Carlos Lima</h3>
+                <p>Enfermeiro</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <form>
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="E-mail" required>
+            <input type="text" placeholder="Cidade" required>
+            <select required>
+                <option value="">Selecione o Estado</option>
+                <option>SP</option>
+                <option>RJ</option>
+                <option>MG</option>
+                <option>RS</option>
+                <option>Outros</option>
+            </select>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 Clínica Vida Plena - Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
